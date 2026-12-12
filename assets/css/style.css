@@ -711,3 +711,68 @@ footer {
 .agendar-btn i {
   margin-right: 10px;
 }
+
+/* ===== PASE (boletos digitales): timbre postal de carta de amor. Solo aparece cuando el link trae ?id=CODIGO ===== */
+.pase[hidden],
+.pase:not([data-estado="listo"]) .pase-reservado {
+  display: none;
+}
+.pase {
+  width: min(100% - 2.5rem, 304px);
+  margin: 1rem auto 4rem;
+  text-align: center;
+}
+.pase * {
+  box-sizing: border-box;
+}
+.pase p {
+  margin: 0;
+  padding: 0;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.pase .pase-nombre {
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.pase {
+  filter: drop-shadow(0 10px 16px rgba(0, 0, 0, 0.35));
+}
+/* El borde picado del timbre: orificios cada 16px en las cuatro orillas */
+.pase-tarjeta {
+  --timbre:
+    linear-gradient(#000 0 0) center / calc(100% - 16px) calc(100% - 16px) no-repeat,
+    radial-gradient(circle, #0000 5px, #000 5.5px) -8px -8px / 16px 16px round;
+  padding: 18px;
+  background: #f8f1e6;
+  font-family: "Instrument Serif", serif;
+  -webkit-mask: var(--timbre);
+  mask: var(--timbre);
+}
+.pase .pase-titulo {
+  padding: 1.6rem 1rem 0;
+  background: #b8002f;
+  font-size: 1.35rem;
+  color: #fff;
+}
+.pase .pase-reservado {
+  margin-top: -1px;
+  padding: 1.2rem 1rem 0;
+  background: #b8002f;
+  font-size: 1.05rem;
+  color: #fff;
+}
+.pase .pase-nombre {
+  margin-top: -1px;
+  padding: 0.2rem 1rem 1.8rem;
+  background: #b8002f;
+  font-size: 2.7rem;
+  line-height: 1;
+  color: #fff;
+}
+.pase .pase-lugares {
+  padding: 0.9rem 1rem 0.2rem;
+  font-size: 1.35rem;
+  color: #b8002f;
+}

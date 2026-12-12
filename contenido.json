@@ -138,6 +138,11 @@
     "confirmarTexto2": ". ¡Los esperamos con alegría!",
     "confirmarBoton": "Confirmar asistencia"
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Pase de invitados",
+    "reservado": "Reservado para"
+  },
   "footer": {
     "texto": "Diseña tu invitación en",
     "link": "https://www.facebook.com/profile.php?id=61568997140138",
