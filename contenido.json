@@ -1,10 +1,10 @@
 {
   "_instrucciones": "Aquí se cambian TODOS los textos, fotos, links y datos de la invitación. Cambia solo lo que está a la derecha de los dos puntos. Los textos aceptan <br /> para saltos de línea. Para ocultar un grupo agrega \"mostrar\": false dentro de él solo si la plantilla lo permite. La fecha de evento.inicio (AAAA-MM-DDTHH:MM) la usan la cuenta regresiva y el calendario.",
   "pagina": {
-    "titulo": "Invitacion San Valentin"
+    "titulo": "Andrea & Luis · San Valentín"
   },
   "evento": {
-    "inicio": "2027-02-14T16:00",
+    "inicio": "2027-02-14T16:30",
     "duracionHoras": 8,
     "tituloCalendario": "Boda Andrea & Luis",
     "detallesCalendario": "Te esperamos para celebrar nuestra boda.",
@@ -14,7 +14,7 @@
     "foto": "assets/img/hero.jpg",
     "fotoAlt": "Hero Image",
     "nombres": "Andrea & Luis",
-    "fecha": "14 de Febrero, 2026",
+    "fecha": "14 de Febrero, 2027",
     "frase": "El amor nos une hoy y para siempre, celebrando el inicio de nuestra eternidad juntos."
   },
   "divisor": {
@@ -22,14 +22,14 @@
     "linea2": "VE"
   },
   "presentacion": {
-    "titulo": "Nuesta Boda",
+    "titulo": "Nuestra Boda",
     "frase": "En tus ojos hallé la promesa de caminos compartidos; en tu risa, la certeza de que cada amanecer será un poema que escribiremos juntos, y en tus manos el hogar en el que siempre querré volver. Te amo hoy y para siempre."
   },
   "separadores": {
     "titulo1": "Nuestra Historia",
     "foto1": "assets/img/hero.jpg",
     "foto1Alt": "Separador",
-    "titulo2": "Justos para siempre",
+    "titulo2": "Juntos para siempre",
     "foto2": "assets/img/portada.jpg",
     "foto2Alt": "Separador"
   },
@@ -66,7 +66,7 @@
     "ceremoniaFoto": "assets/img/hero.jpg",
     "ceremoniaMapa": "https://www.google.com/maps",
     "ceremoniaBoton": "Ver Ubicación",
-    "recepcionTexto": "Los esperamos 20:00 en la fiesta que se llevará a cabo en la <strong> Parroquia San Juan Bautista</strong>, ubicada en la calle <strong> Amor Eterno 123</strong>. ¡No falten!",
+    "recepcionTexto": "Los esperamos 20:00 en la fiesta que se llevará a cabo en el <strong> Salón Jardín Escarlata</strong>, ubicada en la calle <strong> Amor Eterno 123</strong>. ¡No falten!",
     "recepcionFoto": "assets/img/portada.jpg",
     "recepcionMapa": "https://www.google.com/maps",
     "recepcionBoton": "Ver Ubicación"
@@ -132,7 +132,7 @@
     "ninosTitulo": "04 Niños",
     "ninosTexto": "Aunque amamos a los niños, esta ocasión es para adultos. Agradecemos su comprensión y apoyo.",
     "confirmarTitulo": "Confirmar asistencia",
-    "confirmarTexto1": "Por favor, confirmen su asistencia antes del 1 de Febrero de 2026 enviando un correo a",
+    "confirmarTexto1": "Por favor, confirmen su asistencia antes del 1 de Febrero de 2027 enviando un correo a",
     "confirmarLink": "mailto:andrea@example.com",
     "confirmarLinkTexto": "andrea@example.com",
     "confirmarTexto2": ". ¡Los esperamos con alegría!",
@@ -144,9 +144,14 @@
     "reservado": "Reservado para"
   },
   "footer": {
-    "texto": "Diseña tu invitación en",
-    "link": "https://www.facebook.com/profile.php?id=61568997140138",
-    "marca": "Mirai",
-    "anio": "@2025"
+    "texto": "Invitación diseñada por",
+    "marca": "Mirai Contenido Digital",
+    "frase": "El futuro conecta.",
+    "whatsapp": "https://wa.me/525582932796?text=%C2%A1Hola%2C%20Mirai!%20Vi%20una%20invitaci%C3%B3n%20del%20modelo%20San%20Valent%C3%ADn%20y%20me%20gustar%C3%ADa%20una%20as%C3%AD.",
+    "whatsappTexto": "Quiero una invitación así",
+    "instagram": "https://www.instagram.com/mirai.cdigital/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568997140138",
+    "tiktok": "https://www.tiktok.com/@mirai_contenidodigital",
+    "anio": "© 2026"
   }
 }

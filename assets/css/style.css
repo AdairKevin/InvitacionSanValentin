@@ -428,19 +428,11 @@ button:hover {
 }
 
 footer {
-  width: 100%;
-  height: auto;
-  padding: 1rem;
-  text-align: center;
   background-color: var(--bg-footer);
   color: var(--text-secondary);
   font-family: "Instrument Serif", serif;
-  font-size: clamp(0.8rem, 3vw, 1.2rem);
-
-  a {
-    color: var(--text-primary);
-    font-size: 1rem;
-  }
+  --pie-titulo: "MonteCarlo", cursive;
+  --pie-acento: #ff8fa6;
 }
 
 /*==========================
