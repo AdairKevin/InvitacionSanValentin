@@ -32,8 +32,7 @@ let countDown = new Date(DATOS.evento.inicio).getTime(),
     document.getElementById("minutos").innerText = minutos;
     document.getElementById("segundos").innerText = segundos;
 
-    console.log(dias, horas, minutos, segundos);
-  }, second);
+    }, second);
 
 if (segundos == 0) {
   ((document.getElementById("dias").innerText = "00"),
@@ -48,16 +47,15 @@ const playPauseBtn = document.getElementById("playPauseBtn");
 playPauseBtn && playPauseBtn.addEventListener("click", () => {
   if (audio.paused) {
     audio.play();
-    playPauseBtn.textContent = "⏸";
+    playPauseBtn.textContent = "❚❚";
   } else {
     audio.pause();
-    playPauseBtn.textContent = "▶";
+    playPauseBtn.textContent = "▶\uFE0E";
   }
 });
 
 audio && audio.addEventListener("ended", () => {
-  playPauseBtn.textContent = "▶";
-  progressBar.style.width = "0%";
+  playPauseBtn.textContent = "▶\uFE0E";
 });
 
 /* Calendario (semana de lunes a domingo): mes, año, días y botón de Google Calendar salen de evento.inicio */

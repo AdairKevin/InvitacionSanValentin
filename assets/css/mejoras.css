@@ -1,0 +1,83 @@
+/* MEJORAS: se carga al final y solo afina el diseño (lectura, toque y movimiento). */
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+button:active,
+.ubicacion:active {
+  scale: 0.97;
+}
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.musica-flotante {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #b8002f;
+  color: #fff;
+  font-size: 1rem;
+  text-shadow: none;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+.content {
+  max-width: 100%;
+  overflow-x: clip;
+}
+.titulo-contador h1 {
+  margin-top: 14px;
+}
+.contador-container {
+  margin-top: 0;
+}
+.imagen-ceremonia button, .confirmar-asistencia {
+  background: #fff;
+  color: #b8002f;
+  text-shadow: none;
+  font-weight: 700;
+}
+.imagen-ceremonia button {
+  width: 80%;
+  box-shadow: 0 8px 20px rgba(45, 10, 10, 0.35);
+}
+.agendar-btn {
+  background: #b8002f;
+  color: #fff;
+  text-shadow: none;
+}
+@media (hover: hover) {
+  .imagen-ceremonia button:hover, .confirmar-asistencia:hover, .agendar-btn:hover {
+    background: #2d0a0a;
+    color: #fff;
+  }
+}
+.circulos .circulo {
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+.detalles p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (min-width: 768px) {
+  .hero h3 {
+    margin-top: -260px;
+  }
+}

@@ -422,9 +422,11 @@ button {
   transition: background-color 0.3s ease;
 }
 
+@media (hover: hover) {
 button:hover {
   background-color: var(--bg-botones);
   color: var(--text-secondary);
+}
 }
 
 footer {

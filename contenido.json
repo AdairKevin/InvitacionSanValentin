@@ -17,6 +17,10 @@
     "fecha": "14 de Febrero, 2027",
     "frase": "El amor nos une hoy y para siempre, celebrando el inicio de nuestra eternidad juntos."
   },
+  "musica": {
+    "archivo": "assets/musica.mp3",
+    "cancion": "Dos firmas (original de Mirai)"
+  },
   "divisor": {
     "linea1": "LO",
     "linea2": "VE"
@@ -64,11 +68,11 @@
     "titulo": "Ubicación",
     "ceremoniaTexto": "Los esperamos 16:30 en la ceremonia religiosa que se llevará a cabo en la <strong> Parroquia San Juan Bautista</strong>, ubicada en la calle <strong> Amor Eterno 123</strong>. ¡No falten!",
     "ceremoniaFoto": "assets/img/hero.jpg",
-    "ceremoniaMapa": "https://www.google.com/maps",
+    "ceremoniaMapa": "https://www.google.com/maps/search/?api=1&query=Parroquia%20San%20Juan%20Bautista%2C%20Amor%20Eterno%20123",
     "ceremoniaBoton": "Ver Ubicación",
     "recepcionTexto": "Los esperamos 20:00 en la fiesta que se llevará a cabo en el <strong> Salón Jardín Escarlata</strong>, ubicada en la calle <strong> Amor Eterno 123</strong>. ¡No falten!",
     "recepcionFoto": "assets/img/portada.jpg",
-    "recepcionMapa": "https://www.google.com/maps",
+    "recepcionMapa": "https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n%20Jard%C3%ADn%20Escarlata%2C%20Amor%20Eterno%20123",
     "recepcionBoton": "Ver Ubicación"
   },
   "familia": {
@@ -122,19 +126,20 @@
     "titulo": "Detalles importantes",
     "vestimentaTitulo": "01 Código de vestimenta",
     "vestimentaTexto": "Formal: Traje oscuro para los hombres y vestido largo para las mujeres. Por favor, eviten el color blanco. Te dejamos algunas sugerencias de color",
+    "vestimentaColores": ["#2d0a0a", "#7a1f35", "#c98a7d", "#c9a86a", "#3f4a3c"],
     "regalosTitulo": "02 Mesa de regalos",
     "regalosTexto1": "Hemos creado una mesa de regalos en",
-    "regalosLink": "https://www.ejemplo.com/mesaderegalos",
-    "regalosLinkTexto": "Ejemplo.com",
+    "regalosLink": "https://mesaderegalos.liverpool.com.mx/",
+    "regalosLinkTexto": "Liverpool",
     "regalosTexto2": "para aquellos que deseen contribuir a nuestro nuevo hogar. ¡Gracias por su generosidad!",
     "puntualidadTitulo": "03 Puntualidad",
     "puntualidadTexto": "Les pedimos llegar con 15 minutos de anticipación para asegurar que la ceremonia comience a tiempo. ¡Gracias por su comprensión!",
     "ninosTitulo": "04 Niños",
     "ninosTexto": "Aunque amamos a los niños, esta ocasión es para adultos. Agradecemos su comprensión y apoyo.",
     "confirmarTitulo": "Confirmar asistencia",
-    "confirmarTexto1": "Por favor, confirmen su asistencia antes del 1 de Febrero de 2027 enviando un correo a",
-    "confirmarLink": "mailto:andrea@example.com",
-    "confirmarLinkTexto": "andrea@example.com",
+    "confirmarTexto1": "Por favor, confirmen su asistencia antes del 1 de febrero de 2027 por",
+    "confirmarLink": "https://wa.me/?text=%C2%A1Hola%21%20Confirmo%20mi%20asistencia%20a%20la%20boda%20de%20Andrea%20y%20Luis.",
+    "confirmarLinkTexto": "WhatsApp",
     "confirmarTexto2": ". ¡Los esperamos con alegría!",
     "confirmarBoton": "Confirmar asistencia"
   },

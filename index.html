@@ -11,7 +11,8 @@
     <link rel="stylesheet" href="assets/css/pie-mirai.css">
     <link rel="stylesheet" href="assets/css/variables.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
-  </head>
+  <link rel="stylesheet" href="assets/css/mejoras.css">
+</head>
   <body class="center">
     <!-- Todos los textos, fotos y links se editan en contenido.json; aquí solo van variables -->
     <template id="plantilla">
@@ -172,6 +173,7 @@
         <div class="codigo-vestimenta">
           <h2>{{detalles.vestimentaTitulo}}</h2>
           <p>{{detalles.vestimentaTexto}}</p>
+          {{?detalles.vestimentaColores}}<div class="circulos">{{#detalles.vestimentaColores}}<span class="circulo" style="background: {{.}}"></span>{{/detalles.vestimentaColores}}</div>{{/detalles.vestimentaColores}}
         </div>
 
         <div class="mesa-regalos">
@@ -209,7 +211,7 @@
           <h2>{{detalles.confirmarTitulo}}</h2>
           <p>
             {{detalles.confirmarTexto1}}
-            <a href="{{detalles.confirmarLink}}">{{detalles.confirmarLinkTexto}}</a>{{detalles.confirmarTexto2}}
+            <a href="{{detalles.confirmarLink}}" target="_blank" rel="noopener">{{detalles.confirmarLinkTexto}}</a>{{detalles.confirmarTexto2}}
           </p>
 
           <div class="boton-confirmar">
@@ -235,7 +237,12 @@
       {{/footer}}
     </div>
 
-      <script src="assets/js/main.js"></script>
+      {{#musica}}
+      <button class="musica-flotante" id="playPauseBtn" type="button" aria-label="Reproducir o pausar la música">▶&#xFE0E;</button>
+      <audio id="audioPlayer" src="{{musica.archivo}}" loop preload="none"></audio>
+      {{/musica}}
+    <script src="assets/js/mejoras.js"></script>
+    <script src="assets/js/main.js"></script>
       {{#boletos}}<script src="assets/js/boletos.js"></script>{{/boletos}}
     </template>
 
